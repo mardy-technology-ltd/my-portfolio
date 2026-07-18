@@ -1,0 +1,26 @@
+.toggleBtn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--foreground);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-left: 1rem;
+}
+
+.toggleBtn:hover {
+  background: var(--surface-hover);
+  color: var(--primary);
+  transform: rotate(15deg);
+}
+
+@media (max-width: 768px) {
+  .toggleBtn {
+    margin-left: auto;
+  }
+}
